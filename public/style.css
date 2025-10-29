@@ -1,0 +1,90 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #F4EEFF;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 800px;
+  margin: 50px auto;
+  background: #A6B1E1;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #424874;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+form input {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #F4EEFF;
+  border-radius: 5px;
+}
+
+form button {
+  background-color: #424874;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+form button:hover {
+  background-color: #DCD6F7;
+  color: black;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+table th {
+  background-color: #424874;
+  color: white;
+}
+
+.actions button {
+  margin: 0 5px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  color: white;
+}
+
+.actions .edit {
+  background-color: #28a745;
+}
+
+.actions .delete {
+  background-color: #dc3545;
+}
+
+.actions button:hover {
+  opacity: 0.8;
+  color: black;
+}

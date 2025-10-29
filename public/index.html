@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎓 Student Management System</h1>
+
+    <!-- Add Student Form -->
+    <form id="studentForm">
+      <h2>Add / Update Student</h2>
+      <input type="number" id="studentId" placeholder="Student ID" required />
+      <input type="text" id="studentName" placeholder="Student Name" required />
+      <input type="text" id="studentCgpa" placeholder="CGPA" required />
+      <button type="submit">Save Student</button>
+    </form>
+
+    <h2>📋 All Students</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>CGPA</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="studentTableBody">
+        <!-- Students will appear here -->
+      </tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
